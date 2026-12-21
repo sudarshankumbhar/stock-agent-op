@@ -1,0 +1,24 @@
+{
+    "ticker": "AAPL",
+    "lookback": 60,
+    "feature_columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "Daily_Return",
+        "MA_20",
+        "MA_50",
+        "Volatility_20",
+        "Relative_Volume"
+    ],
+    "taget_column": "Close",
+    "train_ratio": 0.7,
+    "validation_ratio": 0.15,
+    "test_ratio": 0.15,
+    "batch_size": 32,
+    "train_end_date": "2024-11-19",
+    "validation_end_date": "2025-11-24",
+    "test_end_date": "2026-11-30"
+}
